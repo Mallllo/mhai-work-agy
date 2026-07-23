@@ -1,5 +1,5 @@
 {
-  "name": "mhai-work",
+  "name": "mhai-work-agy",
   "description": "근무 하네스 — startwork(출근) → goal 루프 → leave(퇴근) 사이클. 루프 엔지니어링 6부품(Automations, Worktrees, Skills, Connectors, Sub-agents, Memory)을 완전 구현한 Antigravity CLI 플러그인",
   "version": "1.0.0",
   "author": { "name": "mhai" }

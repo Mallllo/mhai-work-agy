@@ -1,4 +1,4 @@
-# mhai-work — 근무 하네스 플러그인 (Antigravity CLI)
+# mhai-work-agy — 근무 하네스 플러그인 (Antigravity CLI)
 
 `startwork`(출근) → goal 루프 → `leave`(퇴근) 사이클을 제공한다.
 스킬과 달리 컨텍스트 수집·기록 검증·루프 지속을 셸 스크립트와 훅이 결정론적으로 수행한다.
@@ -66,17 +66,17 @@ mhai-work/
 ### 전역 설치 (모든 프로젝트에서 사용)
 
 ```bash
-# 플러그인 디렉토리를 전역 경로에 복사 또는 심볼릭 링크
-cp -r D:\AntigravityWorkSpace\mhai-work ~/.gemini/antigravity-cli/plugins/mhai-work
-# 또는
-mklink /D "%USERPROFILE%\.gemini\antigravity-cli\plugins\mhai-work" "D:\AntigravityWorkSpace\mhai-work"
+# 플러그인 디렉토리를 전역 경로에 복사 또는 심볼릭 링크/정션
+cp -r D:\AntigravityWorkSpace\mhai-work-agy ~/.gemini/antigravity-cli/plugins/mhai-work-agy
+# 또는 (Windows)
+cmd /c mklink /J "%USERPROFILE%\.gemini\antigravity-cli\plugins\mhai-work-agy" "D:\AntigravityWorkSpace\mhai-work-agy"
 ```
 
 ### 프로젝트별 설치 (특정 프로젝트에서만 사용)
 
 ```bash
 # 프로젝트 루트의 .agents/plugins/ 디렉토리에 복사 또는 심볼릭 링크
-cp -r D:\AntigravityWorkSpace\mhai-work <프로젝트 루트>/.agents/plugins/mhai-work
+cp -r D:\AntigravityWorkSpace\mhai-work-agy <프로젝트 루트>/.agents/plugins/mhai-work-agy
 ```
 
 설치 후 Antigravity CLI를 재시작하면 `startwork`, `leave` 스킬과 SessionStart/Stop 훅이 활성화된다.
